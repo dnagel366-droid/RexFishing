@@ -1,0 +1,18 @@
+## Interface: 16001
+## IconTexture: Interface\AddOns\RexFishing\Assets\Logo
+## Title: RexFishing
+## Notes: Angelsteuerung, Levelguide, Lehrer und Forever-Vorteile.
+## Notes-deDE: Angelsteuerung, Levelguide, Lehrer und Forever-Vorteile.
+## Notes-enUS: Fishing controls, leveling guide, trainers and Forever benefits.
+## Author: Rex addon family; based on FischKlick and OneForAll data
+## X-License: GPL-3.0-or-later
+## Version: 1.2.a
+## SavedVariables: RexFishingDB, FischKlickDB
+## AddonCompartmentFunc: RexFishing_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: RexFishing_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: RexFishing_OnAddonCompartmentLeave
+
+Locale.lua
+Core.lua
+Guide.lua
+

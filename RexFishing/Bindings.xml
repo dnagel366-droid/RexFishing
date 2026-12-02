@@ -1,0 +1,5 @@
+<Bindings>
+  <Binding name="CLICK FischKlickCastButton:LeftButton" category="RexFishing">
+    -- Secure click action; Core.lua supplies the button and localized binding name.
+  </Binding>
+</Bindings>

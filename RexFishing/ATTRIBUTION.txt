@@ -1,0 +1,7 @@
+RexFishing 1.0 Beta
+
+Based on FischKlick 1.2.1.
+Fishing guide, trainer, rank and WoW Forever benefit data adapted from
+OneForAll 6.6.0 by Smoergi.
+
+License: GNU General Public License v3.0 or later (LICENSE.txt).
